@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Petits Démons - Garderie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Logo Les Petits Démons" class="logo">
+    <h1>Les Petits Démons</h1>
+    <p>Un lieu chaleureux et inclusif pour tous les enfants</p>
+    <a href="#contact" class="btn">Inscrivez-vous</a>
+</header>
+
+<nav>
+    <a href="#apropos">À propos</a>
+    <a href="#departements">Départements</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="apropos">
+    <h2>À propos de notre garderie</h2>
+    <p>Notre garderie offre un environnement sécurisé et stimulant où chaque enfant peut s’épanouir à son rythme. Nous collaborons avec les parents pour répondre aux besoins uniques de chaque enfant et favoriser leur développement physique, mental et social.</p>
+</section>
+
+<section id="departements">
+    <h2>Nos départements</h2>
+    <div class="departements">
+        <div class="departement">
+            <h3>Département général</h3>
+            <p>Activités éducatives et ludiques adaptées à tous les enfants.</p>
+        </div>
+        <div class="departement">
+            <h3>Handicap physique</h3>
+            <p>Encadrement et activités adaptés pour les besoins physiques spécifiques.</p>
+        </div>
+        <div class="departement">
+            <h3>Handicap mental</h3>
+            <p>Accompagnement individualisé pour le développement social et cognitif.</p>
+        </div>
+    </div>
+</section>
+
+<section id="galerie">
+    <h2>Galerie</h2>
+    <div class="images">
+        <img src="images/enfants1.jpg" alt="Enfants jouant">
+        <img src="images/enfants2.jpg" alt="Activité éducative">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Pour plus d'informations, appelez-nous au <strong>555-123-456</strong> ou écrivez à <a href="mailto:contact@lpd-garderie.com">contact@lpd-garderie.com</a>.</p>
+    <a href="mailto:contact@lpd-garderie.com" class="btn">Envoyer un message</a>
+</section>
+
+<footer>
+    <p>© 2025 Les Petits Démons - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+header {
+    background-color: #ff9f68;
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+}
+
+header .logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 2.5em;
+}
+
+header p {
+    font-size: 1.2em;
+    margin: 5px 0 15px 0;
+}
+
+.btn {
+    background-color: #ff6f3c;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+nav {
+    background-color: #ffc080;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #ff704d;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.departements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.departement {
+    flex: 1 1 280px;
+    background-color: #fff0e1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.images img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+footer {
+    background-color: #ff9f68;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+section a.btn {
+    display: inline-block;
+    margin-top: 15px;
+}
